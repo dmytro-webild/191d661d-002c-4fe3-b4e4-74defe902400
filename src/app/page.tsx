@@ -88,8 +88,8 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       plans={[
-        { id: "starter", badge: "Essential", price: "$199/mo", subtitle: "Perfect for testing automation", features: ["1 AI Model Personality", "Standard response speed", "Email support"] },
-        { id: "pro", badge: "High Volume", price: "$499/mo", subtitle: "Designed for top 1% models", features: ["Unlimited Model Personalities", "Adaptive PPV triggers", "Priority 24/7 support"] },
+        { id: "starter", badge: "Essential", price: "$199/mo", subtitle: "Best for emerging creators", features: ["1 AI Model Personality", "Standard response speed", "Email support"] },
+        { id: "pro", badge: "High Volume", price: "$499/mo", subtitle: "Best for scaling agencies", features: ["Unlimited Model Personalities", "Adaptive PPV triggers", "Priority 24/7 support"] },
       ]}
       title="Flexible Scaling Tiers"
       description="Choose the level of automation that matches your traffic volume."
